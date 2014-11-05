@@ -1,8 +1,8 @@
 * grok can be found dictionaries in Jars.
- * but dictionaryResources can be used for only files. No directory allowed.
- * dictionaryFiles can be set with directories. but actual local directory needed.
+ * but `dictionaryResources` can be used for only files. No directory allowed.
+ * `dictionaryFiles` can be set with directories. but actual local directory needed.
 
-* "downloadHdfsFile" command is used for grok dictionaries in HDFS.
+* `downloadHdfsFile` command is used for grok dictionaries in HDFS.
 ```
 downloadHdfsFile {
   inputFiles : ["hdfs://c2202.mycompany.com/user/foo/configs/grok-patterns"]
