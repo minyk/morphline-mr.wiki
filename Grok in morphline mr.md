@@ -15,4 +15,7 @@ grok {
 
 * Or pass the distributedcache option with grok dictionaries. Cover this example later.
 
+* Grok Debugger: https://grokdebug.herokuapp.com 
+ * Add custom patterns instead of `dirctionayStrings`
+
 * See http://kitesdk.org/docs/current/kite-morphlines/morphlinesReferenceGuide.html#/grok
