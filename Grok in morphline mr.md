@@ -19,4 +19,12 @@ grok {
  * Add custom patterns instead of `dirctionayStrings`
  * If don't know where to start, click 'Discover' menu, put the log into text box then click 'Discover' button. It will find some grok patterns for you.
 
+* If custom grok debugger is needed, see https://github.com/nickethier/grokdebug
+ * Ruby script.
+```
+rvm use ruby
+bundle install
+rackup config.ru
+```
+
 * See http://kitesdk.org/docs/current/kite-morphlines/morphlinesReferenceGuide.html#/grok
